@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large generated data
+data/*.db
+data/map_tiles/
+
+# Model checkpoints (keep best.pth, ignore intermediates)
+models/latest*.pth
+models/*_v[0-9]*.pth
+
+# Generated predictions and visualizations
+data/unet_pred_*.npy
+data/unet_pred_*.png
+data/classified_*.json
+data/classified_*.png
+data/comparison_*.png
+data/layers_*/
+data/debug_*.png
+data/leg*_*.png
+
+# OS
+.DS_Store

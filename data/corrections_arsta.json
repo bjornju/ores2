@@ -1,0 +1,290 @@
+{
+  "6047,1409": {
+    "x": 6047,
+    "y": 1409,
+    "correct_type": "road",
+    "current_type": "open",
+    "rgb": [
+      236,
+      202,
+      168
+    ],
+    "hsv": [
+      30.0,
+      28.8,
+      92.5
+    ]
+  },
+  "1548,540": {
+    "x": 1548,
+    "y": 540,
+    "correct_type": "contour",
+    "current_type": "white_forest",
+    "rgb": [
+      254,
+      254,
+      254
+    ],
+    "hsv": [
+      0.0,
+      0.0,
+      99.6
+    ]
+  },
+  "2953,2079": {
+    "x": 2953,
+    "y": 2079,
+    "correct_type": "road",
+    "current_type": "open",
+    "rgb": [
+      236,
+      202,
+      168
+    ],
+    "hsv": [
+      30.0,
+      28.8,
+      92.5
+    ]
+  },
+  "1820,1270": {
+    "x": 1820,
+    "y": 1270,
+    "correct_type": "trail",
+    "current_type": "black_symbol",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  },
+  "2110,733": {
+    "x": 2110,
+    "y": 733,
+    "correct_type": "forbidden",
+    "current_type": "open_rough",
+    "rgb": [
+      175,
+      175,
+      17
+    ],
+    "hsv": [
+      60.0,
+      90.3,
+      68.6
+    ]
+  },
+  "2553,1322": {
+    "x": 2553,
+    "y": 1322,
+    "correct_type": "forbidden",
+    "current_type": "open_rough",
+    "rgb": [
+      176,
+      176,
+      17
+    ],
+    "hsv": [
+      60.0,
+      90.3,
+      69.0
+    ]
+  },
+  "1174,1278": {
+    "x": 1174,
+    "y": 1278,
+    "correct_type": "contour",
+    "current_type": "road",
+    "rgb": [
+      188,
+      85,
+      32
+    ],
+    "hsv": [
+      20.4,
+      83.0,
+      73.7
+    ]
+  },
+  "6314,1645": {
+    "x": 6314,
+    "y": 1645,
+    "correct_type": "road",
+    "current_type": "open_rough",
+    "rgb": [
+      228,
+      176,
+      131
+    ],
+    "hsv": [
+      27.8,
+      42.5,
+      89.4
+    ]
+  },
+  "3396,965": {
+    "x": 3396,
+    "y": 965,
+    "correct_type": "forbidden",
+    "current_type": "trail",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  },
+  "3420,973": {
+    "x": 3420,
+    "y": 973,
+    "correct_type": "forbidden",
+    "current_type": "trail",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  },
+  "3396,972": {
+    "x": 3396,
+    "y": 972,
+    "correct_type": "forbidden",
+    "current_type": "trail",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  },
+  "3534,1098": {
+    "x": 3534,
+    "y": 1098,
+    "correct_type": "black_symbol",
+    "current_type": "trail",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  },
+  "3359,1207": {
+    "x": 3359,
+    "y": 1207,
+    "correct_type": "black_symbol",
+    "current_type": "trail",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  },
+  "3186,1812": {
+    "x": 3186,
+    "y": 1812,
+    "correct_type": "black_symbol",
+    "current_type": "trail",
+    "rgb": [
+      38,
+      34,
+      34
+    ],
+    "hsv": [
+      0.0,
+      10.5,
+      14.9
+    ]
+  },
+  "2932,1761": {
+    "x": 2932,
+    "y": 1761,
+    "correct_type": "black_symbol",
+    "current_type": "trail",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  },
+  "4997,1286": {
+    "x": 4997,
+    "y": 1286,
+    "correct_type": "black_symbol",
+    "current_type": "trail",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  },
+  "5207,1238": {
+    "x": 5207,
+    "y": 1238,
+    "correct_type": "black_symbol",
+    "current_type": "trail",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  },
+  "5072,1294": {
+    "x": 5072,
+    "y": 1294,
+    "correct_type": "black_symbol",
+    "current_type": "trail",
+    "rgb": [
+      35,
+      31,
+      32
+    ],
+    "hsv": [
+      345.0,
+      11.4,
+      13.7
+    ]
+  }
+}
